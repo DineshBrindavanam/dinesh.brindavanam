@@ -1,0 +1,357 @@
+/* Aerospace & Computational Fluid Dynamics Theme Overrides */
+:root {
+  --bg-deep: #0b1120;
+  --bg-surface: #111a2e;
+  --bg-surface-hover: #16223b;
+  --accent-primary: #38bdf8;
+  --accent-secondary: #0284c7;
+  --text-heading: #f8fafc;
+  --text-body: #cbd5e1;
+  --text-muted: #94a3b8;
+  --border-subtle: rgba(56, 189, 248, 0.16);
+}
+
+body {
+  background: var(--bg-deep);
+  color: var(--text-body);
+}
+
+a {
+  color: var(--accent-primary);
+}
+a:hover, a:focus {
+  color: #7dd3fc;
+}
+
+h1, h2, h3, h4, h5, .h1, .h2, .h3, .h4, .h5 {
+  color: var(--text-heading);
+}
+
+/* Navbar */
+.ftco-navbar-light {
+  background: rgba(11, 17, 32, 0.85) !important;
+  backdrop-filter: blur(10px);
+}
+.ftco-navbar-light.scrolled {
+  background: rgba(11, 17, 32, 0.96) !important;
+  border-bottom: 1px solid var(--border-subtle);
+}
+.ftco-navbar-light .navbar-brand {
+  color: var(--text-heading) !important;
+  letter-spacing: 0.5px;
+}
+.ftco-navbar-light .navbar-nav > .nav-item > .nav-link {
+  color: var(--text-body);
+}
+.ftco-navbar-light .navbar-nav > .nav-item > .nav-link:hover,
+.ftco-navbar-light .navbar-nav > .nav-item > .nav-link.active {
+  color: var(--accent-primary) !important;
+}
+.ftco-navbar-light .navbar-nav > .nav-item > .nav-link span:before {
+  background: var(--accent-primary);
+}
+
+/* Hero Section */
+.hero .owl-carousel .slider-item .overlay {
+  background: linear-gradient(90deg, rgba(11, 17, 32, 0.92) 0%, rgba(11, 17, 32, 0.72) 55%, rgba(11, 17, 32, 0.25) 100%);
+}
+.owl-carousel.home-slider .slider-item .slider-text .subheading {
+  color: var(--accent-primary);
+  letter-spacing: 3px;
+}
+.owl-carousel.home-slider .slider-item .slider-text h1 span {
+  color: var(--accent-primary);
+}
+.owl-carousel.home-slider .owl-dots .owl-dot.active {
+  background: var(--accent-primary);
+}
+
+/* Buttons */
+.btn.btn-primary {
+  background: var(--accent-primary) !important;
+  border: 1px solid var(--accent-primary) !important;
+  color: #0b1120 !important;
+  font-weight: 600;
+}
+.btn.btn-primary:hover {
+  background: #7dd3fc !important;
+  border-color: #7dd3fc !important;
+  color: #0b1120 !important;
+}
+.btn.btn-white.btn-outline-white {
+  border: 1px solid rgba(248, 250, 252, 0.4) !important;
+  color: var(--text-heading) !important;
+}
+.btn.btn-white.btn-outline-white:hover {
+  background: var(--accent-primary) !important;
+  border-color: var(--accent-primary) !important;
+  color: #0b1120 !important;
+}
+
+/* Section Headings & Spacing */
+.ftco-section {
+  padding: 5.5em 0;
+}
+.heading-section h1.big {
+  color: rgba(56, 189, 248, 0.05);
+}
+
+/* Subsection Headings */
+.subsection-header {
+  display: flex;
+  align-items: center;
+  margin-top: 2.25rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+.subsection-header h3 {
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: var(--text-heading);
+  margin: 0;
+  padding-left: 0.85rem;
+  border-left: 4px solid var(--accent-primary);
+  letter-spacing: 0.3px;
+}
+.subsection-header .subsection-tag {
+  margin-left: auto;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: var(--accent-primary);
+  font-weight: 600;
+}
+
+/* About Section */
+.ftco-about ul.about-info li span:first-child {
+  color: var(--text-heading);
+  width: 145px;
+}
+.ftco-about ul.about-info li span:last-child {
+  color: var(--text-body);
+}
+.ftco-about .counter-wrap .text p span.number {
+  color: var(--accent-primary);
+}
+
+/* Resume Cards */
+.resume-wrap {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  padding: 26px 28px;
+  margin-bottom: 24px;
+  border-radius: 8px;
+  transition: transform 0.25s ease, border-color 0.25s ease, background 0.25s ease;
+  height: calc(100% - 24px);
+}
+.resume-wrap:hover {
+  transform: translateY(-3px);
+  border-color: rgba(56, 189, 248, 0.45);
+  background: var(--bg-surface-hover);
+}
+.resume-wrap .date {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--accent-primary);
+  letter-spacing: 0.5px;
+  display: inline-block;
+  margin-bottom: 6px;
+}
+.resume-wrap h2 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+.resume-wrap .position {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  letter-spacing: 1.2px;
+  display: block;
+}
+.resume-wrap p {
+  font-size: 0.94rem;
+  line-height: 1.65;
+  color: var(--text-body);
+}
+
+/* Expertise / Services Cards */
+.services-1 {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  transition: all 0.25s ease;
+}
+.services-1 .icon i {
+  color: var(--accent-primary);
+}
+.services-1 .desc h3:after {
+  background: var(--accent-primary);
+}
+.services-1:hover {
+  background: var(--accent-primary);
+  border-color: var(--accent-primary);
+  transform: translateY(-4px);
+}
+.services-1:hover .icon i,
+.services-1:hover .desc h3 {
+  color: #0b1120;
+}
+.services-1:hover .desc h3:after {
+  background: #0b1120;
+}
+.services-1 .desc p {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  margin-bottom: 0;
+}
+.services-1:hover .desc p {
+  color: rgba(11, 17, 32, 0.85);
+}
+
+/* Skills & Language Pills */
+.progress-wrap h3 {
+  font-size: 1rem;
+  font-weight: 500;
+}
+.progress {
+  background: var(--bg-surface);
+  height: 10px;
+}
+.progress-bar {
+  background: linear-gradient(90deg, var(--accent-secondary), var(--accent-primary));
+}
+.progress-bar span {
+  color: var(--accent-primary);
+  font-weight: 600;
+}
+.lang-pill {
+  display: inline-block;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-body);
+  padding: 8px 16px;
+  border-radius: 50px;
+  margin: 6px;
+  font-size: 0.9rem;
+}
+.lang-pill strong {
+  color: var(--accent-primary);
+}
+
+/* Projects: Always readable overlay + crisp hover */
+.project {
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+}
+.project .overlay {
+  opacity: 1 !important;
+  background: linear-gradient(180deg, rgba(11, 17, 32, 0.12) 0%, rgba(11, 17, 32, 0.88) 100%) !important;
+  transition: background 0.3s ease;
+}
+.project:hover .overlay {
+  background: linear-gradient(180deg, rgba(2, 132, 199, 0.55) 0%, rgba(11, 17, 32, 0.92) 100%) !important;
+}
+.project .text {
+  opacity: 1 !important;
+  align-self: flex-end;
+  width: 100%;
+  text-align: left !important;
+}
+.project .text h3 {
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+.project .text span {
+  color: var(--accent-primary);
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+  font-weight: 600;
+}
+
+/* Publications & Fellowships */
+.blog-entry {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  overflow: hidden;
+  padding-bottom: 20px;
+  width: 100%;
+}
+.blog-entry .text {
+  padding: 0 22px;
+}
+.blog-entry .meta span {
+  color: var(--accent-primary);
+  font-weight: 600;
+}
+.blog-entry .text .heading a:hover,
+.blog-entry .text .heading a:focus {
+  color: var(--accent-primary);
+}
+
+/* Counters & Collaboration Banner */
+#section-counter {
+  background: var(--bg-surface);
+}
+.ftco-counter .block-18 {
+  background: rgba(11, 17, 32, 0.75);
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+}
+.ftco-counter .text strong.number {
+  color: var(--accent-primary);
+}
+.ftco-hireme {
+  position: relative;
+}
+.ftco-hireme:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(11, 17, 32, 0.72);
+}
+.ftco-hireme .container {
+  position: relative;
+  z-index: 1;
+}
+.ftco-hireme h2 span {
+  color: var(--accent-primary);
+}
+
+/* Contact & Footer */
+.contact-section .box {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  width: 100%;
+}
+.contact-section .box .icon {
+  background: rgba(56, 189, 248, 0.12);
+}
+.contact-section .box .icon span {
+  color: var(--accent-primary);
+}
+.contact-section .contact-form {
+  background: #f8fafc !important;
+  border-radius: 0 8px 8px 0;
+}
+@media (max-width: 767.98px) {
+  .contact-section .contact-form {
+    border-radius: 8px;
+  }
+}
+.ftco-footer {
+  background: #060a14;
+  border-top: 1px solid var(--border-subtle);
+}
+.ftco-footer .ftco-footer-social li a {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+}
+.ftco-footer .ftco-footer-social li a:hover {
+  background: var(--accent-primary);
+  color: #0b1120;
+}
